@@ -6,7 +6,10 @@ class Program
     {
 
     }
-    static void greetWhite(){
+    static void greetWhite(){greetBlack
         Console.WriteLine("hello everyone")
+    }
+    static void greetBlack(){
+        Console.WriteLine("hello Black")
     }
 }

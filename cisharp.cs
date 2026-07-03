@@ -4,6 +4,9 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Привет");
+
+    }
+    static void greetWhite(){
+        Console.WriteLine("Hello White")
     }
 }

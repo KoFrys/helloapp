@@ -7,6 +7,6 @@ class Program
 
     }
     static void greetWhite(){
-        Console.WriteLine("Hello White")
+        Console.WriteLine("hello everyone")
     }
 }
